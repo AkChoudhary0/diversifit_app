@@ -1,0 +1,10 @@
+{
+  "name": "DiversifitApp",
+  "displayName": "DiversifitApp",
+  "android": {
+    "package": "com.anonymous.diversifitapp"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.diversifitapp"
+  }
+}
